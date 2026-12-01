@@ -603,7 +603,7 @@ input:checked + .sw-track::before { transform: translateX(16px); }
                     </div>
                     <div class="fp-group span2">
                         <label class="fp-label">Address</label>
-                        <input class="fp-input" id="coAddr" value="1053 Zabarte rd, Caloocan city" oninput="markUnsaved(); renderPreview()">
+                        <input class="fp-input" id="coAddr" value="1053 Zapote rd, Caloocan city" oninput="markUnsaved(); renderPreview()">
                     </div>
                     <div class="fp-group">
                         <label class="fp-label">Email</label>
