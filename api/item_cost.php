@@ -673,15 +673,15 @@ input:checked + .sw-track::before { transform: translateX(16px); }
                     </div>
                     <div class="fp-group span2">
                         <label class="fp-label">Address</label>
-                        <input class="fp-input" id="coAddr" value="Quezon City, Metro Manila" oninput="renderPreview()">
+                        <input class="fp-input" id="coAddr" value="1053 Zapote rd, Caloocan city" oninput="renderPreview()">
                     </div>
                     <div class="fp-group">
                         <label class="fp-label">Email</label>
-                        <input class="fp-input" id="coEmail" value="info@suntastic.ph" oninput="renderPreview()">
+                        <input class="fp-input" id="coEmail" value="suntasticsolarcorporation@gmail.com" oninput="renderPreview()">
                     </div>
                     <div class="fp-group">
                         <label class="fp-label">Telephone</label>
-                        <input class="fp-input" id="coTel" value="+63 917 000 0000" oninput="renderPreview()">
+                        <input class="fp-input" id="coTel" value="(02) 8641 6976" oninput="renderPreview()">
                     </div>
                 </div>
             </div>
