@@ -377,12 +377,12 @@ $phone = '(02) 8641 6976';
             <input id="date" name="date" type="date" value="<?= $v('date', date('Y-m-d')) ?>" required>
           </div>
           <div>
-            <label for="received_from">Paid By</label>
-            <input id="received_from" name="received_from" value="<?= $v('received_from') ?>" placeholder="Name of payer required">
+            <label for="received_from">Received By</label>
+            <input id="received_from" name="received_from" value="<?= $v('received_from') ?>" placeholder="Name of payment receiver" required">
           </div>
           <div>
-            <label for="received_by">Received By</label>
-            <input id="received_by" name="received_by" value="<?= $v('received_by') ?>" placeholder="Name of payment receiver" required>
+            <label for="received_by">Paid By</label>
+            <input id="received_by" name="received_by" value="<?= $v('received_by') ?>" placeholder="Name of payer required" required>
           </div>
         </div>
 
