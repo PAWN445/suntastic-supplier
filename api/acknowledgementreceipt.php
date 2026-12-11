@@ -291,7 +291,7 @@ $phone = '(02) 8641 6976';
       </section>
 
       <p class="statement">
-        This confirms that the items, documents or payment listed below were received in good order.
+        This document acknowledges receipt of the initial down payment for the proposed solar PV system supply and installation project. This payment represents only a partial payment of the total project amount.**
       </p>
 
       <table class="items">
