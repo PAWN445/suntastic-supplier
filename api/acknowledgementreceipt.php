@@ -275,11 +275,11 @@ $phone = '(02) 8641 6976';
     <div class="body">
       <section class="parties">
         <div>
-          <div class="label">Delivered from</div>
+          <div class="label">Received By</div>
           <div class="value"><?= e($receipt['received_from']) ?></div>
         </div>
         <div>
-          <div class="label">Received by</div>
+          <div class="label">Paid By</div>
           <div class="value"><?= e($receipt['received_by']) ?></div>
         </div>
         <?php if ($receipt['reference'] !== ''): ?>
@@ -377,12 +377,12 @@ $phone = '(02) 8641 6976';
             <input id="date" name="date" type="date" value="<?= $v('date', date('Y-m-d')) ?>" required>
           </div>
           <div>
-            <label for="received_from">Delivered from</label>
-            <input id="received_from" name="received_from" value="<?= $v('received_from') ?>" placeholder="Supplier or person's name" required>
+            <label for="received_from">Paid By</label>
+            <input id="received_from" name="received_from" value="<?= $v('received_from') ?>" placeholder="Name of payer required>
           </div>
           <div>
-            <label for="received_by">Received by</label>
-            <input id="received_by" name="received_by" value="<?= $v('received_by') ?>" placeholder="Name of receiver" required>
+            <label for="received_by">Received By</label>
+            <input id="received_by" name="received_by" value="<?= $v('received_by') ?>" placeholder="Name of payment receiver" required>
           </div>
         </div>
 
