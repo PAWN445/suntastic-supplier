@@ -378,7 +378,7 @@ $phone = '(02) 8641 6976';
           </div>
           <div>
             <label for="received_from">Paid By</label>
-            <input id="received_from" name="received_from" value="<?= $v('received_from') ?>" placeholder="Name of payer required>
+            <input id="received_from" name="received_from" value="<?= $v('received_from') ?>" placeholder="Name of payer required">
           </div>
           <div>
             <label for="received_by">Received By</label>
