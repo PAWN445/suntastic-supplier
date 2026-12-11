@@ -328,8 +328,8 @@ $phone = '(02) 8641 6976';
       <?php endif; ?>
 
       <div class="sign">
-        <div><?= e($receipt['received_by']) ?><small>Received by. Signature over printed name</small></div>
-        <div><?= e($receipt['received_from']) ?><small>Delivered from. Signature over printed name</small></div>
+        <div><?= e($receipt['received_by']) ?><small>Paid by. Signature over printed name</small></div>
+        <div><?= e($receipt['received_from']) ?><small>Received By. Signature over printed name</small></div>
       </div>
     </div>
 
