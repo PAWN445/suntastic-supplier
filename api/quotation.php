@@ -704,43 +704,6 @@ input:checked + .sw-track::before { transform: translateX(16px); }
                 </div>
             </div>
 
-            <!-- Warranty Terms -->
-            <div class="fp-card">
-                <div class="fp-title">🛡 Warranty Terms &amp; Conditions</div>
-                <div class="fp-group">
-                    <textarea class="fp-input" id="qWarranty" rows="5" oninput="markUnsaved(); renderPreview()">1. Warranty Period:
-Twelve (12) year warranty on Solar Panels. Five (5) year warranty on Inverters. Two (2) year warranty on Batteries.
-2. Return Requirements:
-Defective unit must be returned with the box and complete accessories.
-3. Shipping Costs:
-The purchaser shoulders the shipping fee of both the defective unit and the replacement.
-4. Transferability:
-This warranty is non-transferable.</textarea>
-                </div>
-            </div>
-
-            <!-- Warranty Exclusions -->
-            <div class="fp-card">
-                <div class="fp-title">⚠ Warranty Exclusions</div>
-                <div class="fp-group">
-                    <textarea class="fp-input" id="qExclusions" rows="4" oninput="markUnsaved(); renderPreview()">The warranty will be null and void under the following circumstances:
-1. Force Majeure / Acts of God: Damages due to typhoons, floods, fire, lightning, earthquakes, etc.
-2. Improper Handling: Damages caused by accident, misuse, abuse, faulty or improper installation, poor or lack of maintenance.
-3. Tampered Serial Number: If the product's serial number is removed, obliterated, tampered with, or defaced.</textarea>
-                </div>
-            </div>
-
-            <!-- Payment Details -->
-            <div class="fp-card">
-                <div class="fp-title">🏦 Payment Details</div>
-                <div class="fp-group">
-                    <textarea class="fp-input" id="qPayment" rows="3" oninput="markUnsaved(); renderPreview()">Payment Details: Banks Transfer or Deposit
-BDO Unibank (Banco De Oro)
-Account Number: 0000-0000-0000
-Account Name: SUNTASTIC SOLAR CORP.</textarea>
-                </div>
-            </div>
-
             <!-- Export / Save -->
             <div class="fp-card">
                 <div class="fp-title">📤 I-export / I-save</div>
